@@ -96,9 +96,8 @@ hl.config({
     },
 
     master = {
-        special_scale_factor = 0.8,
-        new_on_top           = false,
-        orientation          = "left",
+        new_on_top  = false,
+        orientation = "left",
     },
 
     binds = {
@@ -343,6 +342,9 @@ hl.window_rule({
     max_size         = { 1, 1 },
     opacity          = 0.0,
 })
+
+-- Special workspace scale (replaces deprecated master.special_scale_factor)
+hl.workspace_rule({ workspace = "special", default_scale = 0.8 })
 
 -- Smart gaps (no gaps when only one window)
 hl.workspace_rule({ workspace = "w[t1]",  gaps_out = 0, gaps_in = 0 })
