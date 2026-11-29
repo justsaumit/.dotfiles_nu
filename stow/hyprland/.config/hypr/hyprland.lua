@@ -343,8 +343,8 @@ hl.window_rule({
     opacity          = 0.0,
 })
 
--- Special workspace scale (replaces deprecated master.special_scale_factor)
-hl.workspace_rule({ workspace = "special", default_scale = 0.8 })
+-- Replaces deprecated master.special_scale_factor = 0.8 (~10% padding each side)
+hl.workspace_rule({ workspace = "special", gaps_out = { top = 108, bottom = 108, left = 192, right = 192 } })
 
 -- Smart gaps (no gaps when only one window)
 hl.workspace_rule({ workspace = "w[t1]",  gaps_out = 0, gaps_in = 0 })
