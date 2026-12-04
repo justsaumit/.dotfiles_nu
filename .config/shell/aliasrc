@@ -21,8 +21,7 @@ alias \
 	bbb='brave --tor' \
 	github='brave https://github.com/justsaumit' \
         ff='librewolf' \
-	v='nvim' \
-	sv='sudo nvim' \
+	sv='sudoedit' \
 	vim='nvim' \
 	r='ranger' \
 	sr='sudo ranger' \
